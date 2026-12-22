@@ -1,1 +1,11 @@
-{"products":[],"announcements":[],"settings":{"siteName":"LegendMC MarketPlace"}}
+{
+  "products": [],
+  "announcements": [],
+  "settings": {
+    "siteName": "LegendMC MarketPlace",
+    "tagline": "",
+    "maintenanceMode": false,
+    "featuredBannerEnabled": true,
+    "usdToTomanRate": 2895000
+  }
+}
