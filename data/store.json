@@ -9,14 +9,14 @@
       "price": 0,
       "developer": "Minecraft Anticheat",
       "version": "2.9.7.30",
-      "status": "published",
+      "status": "draft",
       "discountPrice": 0,
       "priceToman": 0,
       "discountPriceToman": 0,
       "id": "21fdc16b-f3b7-47c6-9967-73c5cb253a4f",
       "_id": "21fdc16b-f3b7-47c6-9967-73c5cb253a4f",
       "createdAt": "2026-12-22T18:50:22.405Z",
-      "updatedAt": "2026-12-22T18:50:22.405Z"
+      "updatedAt": "2026-12-22T18:50:37.126Z"
     }
   ],
   "announcements": [
